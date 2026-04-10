@@ -1,0 +1,216 @@
+Bài 1: 
+Your Cart
+//div[text()='Swag Labs']
+//span[text()='Your Cart']
+//a[@class='shopping_cart_link']
+//div[text()='QTY']
+//div[text()='Description']
+//div[text()='Sauce Labs Backpack']
+//div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']/descendant::div[text()='1']
+//div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_desc']
+//div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_price']
+//div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']/descendant::button[@class='btn btn_secondary btn_small cart_button']
+//div[text()='Sauce Labs Bike Light']
+//div[text()='Sauce Labs Bike Light']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_desc']
+//div[text()='Sauce Labs Bike Light']/ancestor::div[@class='cart_item']/descendant::div[@class='cart_quantity']
+//div[text()='Sauce Labs Bike Light']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_price']
+//div[text()='Sauce Labs Bike Light']/ancestor::div[@class='cart_item']/descendant::button[@class='btn btn_secondary btn_small cart_button']
+//div[text()='Sauce Labs Bolt T-Shirt']
+//div[text()='Sauce Labs Bolt T-Shirt']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_desc']
+//div[text()='Sauce Labs Bolt T-Shirt']/ancestor::div[@class='cart_item']/descendant::div[@class='cart_quantity']
+//div[text()='Sauce Labs Bolt T-Shirt']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_price']
+//div[text()='Sauce Labs Bolt T-Shirt']/ancestor::div[@class='cart_item']/descendant::button[@class='btn btn_secondary btn_small cart_button']
+//div[text()='Sauce Labs Fleece Jacket']
+//div[text()='Sauce Labs Fleece Jacket']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_desc']
+//div[text()='Sauce Labs Fleece Jacket']/ancestor::div[@class='cart_item']/descendant::div[@class='cart_quantity']
+//div[text()='Sauce Labs Fleece Jacket']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_price']
+//div[text()='Sauce Labs Fleece Jacket']/ancestor::div[@class='cart_item']/descendant::button[@class='btn btn_secondary btn_small cart_button']
+//button[@id='continue-shopping']
+//button[@id='checkout']
+Checkout Your Informatin
+//span[text()='Checkout: Your Information']
+//a[@class='shopping_cart_link']
+//input[@id='first-name']
+//input[@id='last-name']
+//input[@id='postal-code']
+//button[@id='cancel']
+//input[@id='continue']
+Checkout Overview
+	//span[text()='Checkout: Overview']
+	//div[text()='QTY']
+	//div[text()='Description']
+	//div[text()='Sauce Labs Backpack']
+	//div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_desc']
+	//div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_price']
+	//div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']/descendant::div[@class='cart_quantity']
+	//div[text()='Sauce Labs Bike Light']
+	//div[text()='Sauce Labs Bike Light']/ancestor::div[@class='cart_item']/descendant::div[@class='cart_quantity']
+	//div[text()='Sauce Labs Bike Light']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_desc']
+	//div[text()='Sauce Labs Bike Light']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_price']
+	//div[text()='Sauce Labs Bolt T-Shirt']
+	//div[text()='Sauce Labs Bolt T-Shirt']/ancestor::div[@class='cart_item']/descendant::div[@class='cart_quantity']
+	//div[text()='Sauce Labs Bolt T-Shirt']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_desc']
+	//div[text()='Sauce Labs Bolt T-Shirt']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_price']
+	//div[text()='Sauce Labs Fleece Jacket']
+	//div[text()='Sauce Labs Fleece Jacket']/ancestor::div[@class='cart_item']/descendant::div[@class='cart_quantity']
+	//div[text()='Sauce Labs Fleece Jacket']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_desc']
+	//div[text()='Sauce Labs Fleece Jacket']/ancestor::div[@class='cart_item']/descendant::div[@class='inventory_item_price']
+	//div[contains(text(),'Payment Information:')]
+	//div[contains(text(),'SauceCard #31337')]
+	//div[contains(text(),'Shipping Information:')]
+	//div[contains(text(),'Free Pony Express Delivery!')]
+	//div[contains(text(),'Price Total')]
+	//div[@class='summary_subtotal_label']
+	//div[@class='summary_tax_label']
+	//div[@class='summary_total_label']
+	//button[@id='cancel']
+	//button[@id='finish']
+
+Bài 2:
+1. 
+Feature: Đăng nhập vào hệ thống
+Scenario: Đăng nhập thành công
+Given: Người dùng đang ở trang đăng nhập
+When: Người dùng nhập username ='standard_user'
+And Người dùng nhập Password ='secret_sauce'
+And Người dùng nhấn nút Loggin
+Then Người dùng được chuyển sang trang Danh sách sản phầm
+
+2.
+Feature: ĐĐăng nhập vào hệ thống
+Scenario: Đăng nhập không thành công với tài khoản không hợp lệ
+Given: Người dùng đang ở trang đăng nhập
+When: Người dùng nhập username ='admin'
+And Người dùng nhập Password ='secret_sauce'
+And Người dùng nhấn nút Loggin
+Then Hiển thị thông báo lỗi
+
+3.
+Feature: ĐĐăng nhập vào hệ thống
+Scenario: Đăng nhập không thành công với tài khoản để trống các trường
+Given: Người dùng đang ở trang đăng nhập
+When: Người dùng nhập username =
+And Người dùng nhập Password =
+And Người dùng nhấn nút Loggin
+Then Hiển thị thông báo lỗi
+
+4.
+Feature: Product
+Scenario: Thêm sản phẩm vào giỏ hàng thành công
+Given Người dùng đang ở trang màn Danh sách sản phầm
+When: Người dùng nhấn nút Add to cart ở sản phẩm "Sauce Labs Onesie'
+Then Giỏ hàng hiển thị số lượng 1 sản phẩm
+
+5. 
+Feature: Product
+Scenario: Xoá sản phẩm 
+Given Người dùng đang ở trang màn Danh sách sản phầm
+When: Người dùng nhấn nút Remove ở sản phẩm "Sauce Labs Onesie'
+Then Giỏ hàng hiển thị số lượng 1 sản phẩm
+
+6. 
+Feature: Product
+Scenario: Sắp xếp sản phẩm 
+Given Người dùng đang ở trang màn Danh sách sản phầm
+When: Người dùng chọn cách sắp xếp danh sách sản phẩm  
+Then Sản phẩm sẽ được sắp xếp lại theo yêu cầu người dùng đã chọn
+
+7. 
+Feature: Your Cart
+Scenario: Xoá sản phẩm ở giỏ hàng thành công
+Given Người dùng đang ở trang màn Danh sách sản phầm
+When: Người dùng nhấn vào giỏ hàng
+And Người dùng nhấn vào nút Remove ở sản phẩm "Sauce Labs Onesie'
+Then Giỏ hàng không còn hiển thị sản phẩm 
+
+8.
+Feature: Your Cart
+Scenario: Quay lại màn Product
+Given Người dùng đang ở trang màn Your Cart
+When: Người dùng nhấn Continue Shopping
+Then Hiển thị màn hình Product
+
+8.
+Feature: Your Cart
+Scenario: Checkout khi trong giỏ hàng không có sản phẩm
+Given Người dùng đang ở trang màn Your Cart
+When: Người dùng nhấn vào vào nút Remove ở sản phẩm "Sauce Labs Onesie'
+And Người dùng nhấn vào nút Checkout
+Then Hiển thị màn hình Checkout: Your Information
+
+9.
+Feature: Your Cart
+Scenario: Checkout khi trong giỏ hàng có sản phẩm
+Given Người dùng đang ở trang màn Your Cart
+When: Người dùng nhấn vào vào nút Remove ở sản phẩm "Sauce Labs Onesie'
+And Người dùng nhấn vào nút Checkout
+Then Hiển thị màn hình Checkout: Your Information
+
+10. 
+Feature: Checkout: Your Information
+  Scenario: Checkout không thành công khi để trông các trường thông tin
+    Given Người dùng đang ở màn Checkout: Your Information
+    When  Để trống các trường thông tin
+	And Người dùng nhấn vào Continue
+    Then  Hiển thị thông báo lỗi
+	
+11. 
+Feature: Checkout: Your Information
+  Scenario: Checkout không thành công khi để nhập First Name
+    Given Người dùng đang ở màn Checkout: Your Information
+    When  Người dùng nhập trường First Name và để trống Last Name và Zip/Postal Code
+	And Người dùng nhấn vào Continue
+    Then  Hiển thị thông báo lỗi
+	
+12.
+Feature: Checkout: Your Information
+  Scenario: Checkout không thành công khi để nhập First Name và Last Name 
+    Given Người dùng đang ở màn Checkout: Your Information
+    When  Người dùng nhập trường First Name,Last Name và để trống  Zip/Postal Code
+	And Người dùng nhấn vào Continue
+    Then  Hiển thị thông báo lỗi
+	
+13. 
+Feature: Checkout: Your Information
+  Scenario: Checkout thành công khi để nhập First Name, Last Name, Zip/Postal Code
+    Given Người dùng đang ở màn Checkout: Your Information
+    When  Người dùng nhập trường First Name,Last Name và Zip/Postal Code
+	And Người dùng nhấn vào Continue
+    Then  Hiển thị màn hình Checkout: Overview
+	
+14. 
+Feature: Checkout: Your Information
+  Scenario: Cancel thành công khi để nhập First Name, Last Name, Zip/Postal Code
+    Given Người dùng đang ở màn Checkout: Your Information
+    When  Người dùng nhập trường First Name,Last Name và Zip/Postal Code
+	And Người dùng nhấn vào Cancel
+    Then  Hiển thị màn hình Your Cart và những dữ liệu đã nhập bị xoá hết
+
+14. 
+Feature: Checkout: Your Information
+  Scenario: Cancel thành công khi để để trống First Name, Last Name, Zip/Postal Code
+    Given Người dùng đang ở màn Checkout: Your Information
+    When  Người dùng để trống trường First Name,Last Name và Zip/Postal Code
+	And Người dùng nhấn vào Cancel
+    Then  Hiển thị màn hình Your Cart 
+	
+15. 
+Feature: Checkout: Overview
+  Scenario: Cancel thành công 
+    Given Người dùng đang ở màn Checkout: Overview
+    When Người dùng nhấn vào Cancel
+    Then  Hiển thị màn hình Product
+	
+16. 
+Feature: Checkout: Overview
+  Scenario: Finish thành công 
+    Given Người dùng đang ở màn Checkout: Overview
+    When Người dùng nhấn vào Finish
+    Then  Hiển thị màn hình Checkout: Complete!
+
+17.
+Feature: Checkout: Complete!
+  Scenario: Quay lại Product thành công
+    Given Người dùng đang ở màn Checkout: Complete!
+    When Người dùng nhấn vào Back Home
+    Then  Hiển thị màn hình Product
